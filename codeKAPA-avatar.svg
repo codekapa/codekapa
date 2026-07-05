@@ -1,79 +1,91 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0a0a1a"/>
-      <stop offset="100%" style="stop-color:#0d1117"/>
-    </linearGradient>
     <linearGradient id="kGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#00d4ff"/>
       <stop offset="50%" style="stop-color:#7b2ff7"/>
       <stop offset="100%" style="stop-color:#ff6b35"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="aGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#f7971e"/>
       <stop offset="100%" style="stop-color:#ffd200"/>
     </linearGradient>
     <filter id="glow">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feGaussianBlur stdDeviation="8" result="b"/>
       <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="blur"/>
+        <feMergeNode in="b"/>
+        <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="glowSoft">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(0,212,255,0.03)" stroke-width="0.5"/>
-    </pattern>
   </defs>
 
-  <!-- Background -->
-  <rect width="500" height="500" fill="url(#bgGrad)"/>
-  <rect width="500" height="500" fill="url(#grid)"/>
+  <rect width="500" height="500" fill="#0d1117"/>
+
+  <!-- Background code lines -->
+  <g font-family="'Courier New', monospace" font-size="9" fill="rgba(255,255,255,0.04)" font-weight="400">
+    <text x="20" y="30">import { defineConfig } from 'codekapa'</text>
+    <text x="20" y="42">const app = createApp({ name: 'KAPA' })</text>
+    <text x="300" y="55">npm install -g codekapa</text>
+    <text x="20" y="70">app.use(router).use(auth).use(logger)</text>
+    <text x="280" y="85">git commit -m "feat: init"</text>
+    <text x="20" y="100">app.get('/status', (req, res) =&gt; {</text>
+    <text x="35" y="112">res.json({ status: 'ok', version: '2.1' })</text>
+    <text x="20" y="124">})</text>
+    <text x="330" y="140">Python 3.14 • yt-dlp</text>
+    <text x="20" y="155">class KAMIKA:</text>
+    <text x="35" y="167">def download(self, url):</text>
+    <text x="50" y="179">return self.fetch(url).convert()</text>
+    <text x="330" y="195">const kapa = 'codeKAPA'</text>
+    <text x="20" y="210">from fastapi import FastAPI</text>
+    <text x="20" y="222">app = FastAPI(title="KAPA")</text>
+    <text x="300" y="240">./kamika --download</text>
+    <text x="20" y="255">@app.get("/")</text>
+    <text x="35" y="267">def root(): return {"KAPA": "ready"}</text>
+    <text x="300" y="285">pip install yt-dlp</text>
+    <text x="20" y="300">async function build() {</text>
+    <text x="35" y="312">await init(); console.log('KAPA ready')</text>
+    <text x="20" y="324">}</text>
+    <text x="330" y="340">docker run -d kapa/app</text>
+    <text x="20" y="355">export const VERSION = '2.1.0'</text>
+    <text x="20" y="367">const stack = ['Python', 'Node', 'FastAPI']</text>
+    <text x="300" y="385">// TODO: deploy</text>
+    <text x="20" y="400">app.build().then(() =&gt; {</text>
+    <text x="35" y="412">console.log('🚀 ready')</text>
+    <text x="20" y="424">})</text>
+    <text x="330" y="440">codekapa@latest</text>
+    <text x="20" y="455">module.exports = { name: 'KAPA' }</text>
+    <text x="20" y="467">if (code) { build(); } else { learn(); }</text>
+    <text x="300" y="482">KAPA === codeKAPA</text>
+  </g>
 
   <!-- Terminal bracket top-left -->
-  <text x="45" y="65" font-family="'Courier New', monospace" font-size="18" fill="rgba(0,212,255,0.15)" font-weight="bold">{ /*</text>
-
+  <text x="25" y="50" font-family="'Courier New', monospace" font-size="16" fill="rgba(0,212,255,0.1)" font-weight="bold">{ /*</text>
   <!-- Terminal bracket bottom-right -->
-  <text x="340" y="475" font-family="'Courier New', monospace" font-size="18" fill="rgba(0,212,255,0.15)" font-weight="bold">*/ }</text>
+  <text x="345" y="480" font-family="'Courier New', monospace" font-size="16" fill="rgba(0,212,255,0.1)" font-weight="bold">*/ }</text>
 
-  <!-- K letter - main icon -->
+  <!-- K letter -->
   <text x="250" y="290" font-family="'Segoe UI', 'Arial Black', sans-serif" font-size="280"
         fill="url(#kGrad)" text-anchor="middle" font-weight="900" filter="url(#glow)">
     K
   </text>
 
-  <!-- Code bracket decoration behind K -->
-  <text x="250" y="240" font-family="'Courier New', monospace" font-size="100" 
+  <!-- Code brackets behind K -->
+  <text x="250" y="240" font-family="'Courier New', monospace" font-size="100"
         fill="rgba(123,47,247,0.06)" text-anchor="middle" font-weight="bold">&lt;</text>
   <text x="250" y="370" font-family="'Courier New', monospace" font-size="100"
         fill="rgba(123,47,247,0.06)" text-anchor="middle" font-weight="bold">/&gt;</text>
 
-  <!-- Underline accent -->
-  <line x1="140" y1="340" x2="360" y2="340" stroke="url(#accentGrad)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <!-- Accent line -->
+  <line x1="140" y1="340" x2="360" y2="340" stroke="url(#aGrad)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
   <circle cx="140" cy="340" r="3" fill="#f7971e" opacity="0.6"/>
   <circle cx="360" cy="340" r="3" fill="#ffd200" opacity="0.6"/>
 
   <!-- codeKAPA text -->
   <text x="250" y="405" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="28"
-        fill="rgba(224,224,224,0.7)" text-anchor="middle" font-weight="300" letter-spacing="6">
+        fill="rgba(224,224,224,0.65)" text-anchor="middle" font-weight="300" letter-spacing="6">
     codeKAPA
   </text>
 
-  <!-- Small decorative dots -->
-  <circle cx="80" cy="150" r="1.5" fill="#00d4ff" opacity="0.25"/>
-  <circle cx="420" cy="180" r="1" fill="#7b2ff7" opacity="0.2"/>
-  <circle cx="380" cy="400" r="1.5" fill="#ff6b35" opacity="0.2"/>
-  <circle cx="120" cy="380" r="1" fill="#00d4ff" opacity="0.15"/>
-  <circle cx="430" cy="80" r="1" fill="#f7971e" opacity="0.2"/>
-  <circle cx="70" cy="430" r="1" fill="#7b2ff7" opacity="0.15"/>
-
-  <!-- Cursor blink -->
-  <text x="365" y="65" font-family="'Courier New', monospace" font-size="14" fill="rgba(0,212,255,0.3)">_</text>
+  <!-- Cursor -->
+  <text x="365" y="50" font-family="'Courier New', monospace" font-size="12" fill="rgba(0,212,255,0.25)">_</text>
 </svg>
