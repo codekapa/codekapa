@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+  <defs>
+    <linearGradient id="kapaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="40%" style="stop-color:#7b2ff7"/>
+      <stop offset="100%" style="stop-color:#f7971e"/>
+    </linearGradient>
+    <linearGradient id="tagGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#7b2ff7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tag <code> -->
+  <text x="300" y="65" font-family="'Courier New', 'JetBrains Mono', monospace" font-size="20"
+        fill="url(#tagGrad)" text-anchor="middle" font-weight="600" letter-spacing="1">
+    &lt;code&gt;
+  </text>
+
+  <!-- KAPA main -->
+  <text x="300" y="145" font-family="'Segoe UI', 'Inter', 'Arial Black', sans-serif" font-size="100"
+        fill="url(#kapaGrad)" text-anchor="middle" font-weight="900" letter-spacing="10">
+    KAPA
+  </text>
+
+  <!-- Tag </code> -->
+  <text x="300" y="180" font-family="'Courier New', 'JetBrains Mono', monospace" font-size="20"
+        fill="url(#tagGrad)" text-anchor="middle" font-weight="600" letter-spacing="1">
+    &lt;/code&gt;
+  </text>
+</svg>
